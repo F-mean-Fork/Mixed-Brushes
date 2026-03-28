@@ -1,0 +1,43 @@
+lat : name : gradients : 1 
+lat : name : geometry : flat 
+lat : name : n_layers : 295 
+lat : name : lambda : 0.16666666666666666667 
+lat : name : latticetype : standard 
+lat : name : bondlength : 3.1e-10 
+lat : name : lowerbound : surface 
+mon : lower : freedom : frozen 
+mon : lower : frozen_range : lowerbound 
+lat : name : upperbound : mirror1 
+sys : name : temperature : 298.15 
+mon : X1 : freedom : pinned 
+mon : X1 : pinned_range : 1 
+mon : A1 : freedom : free 
+mon : E1 : freedom : free 
+mon : X2 : freedom : pinned 
+mon : X2 : pinned_range : 1 
+mon : A2 : freedom : free 
+mon : E2 : freedom : free 
+mon : W : freedom : free 
+mon : X1 : chi - W : 0.0 
+mon : A1 : chi - W : 0.0 
+mon : E1 : chi - W : 0.0 
+mon : X2 : chi - W : 0.0 
+mon : A2 : chi - W : 0.0 
+mon : E2 : chi - W : 0.0 
+mol : Water : freedom : solvent 
+mol : Water : composition : (W)1 
+mol : linear_chain : freedom : restricted 
+mol : linear_chain : composition : (X1)1(A1)873(E1)1 
+mol : linear_chain : theta : 437.5 
+mol : comb_chain : freedom : restricted 
+mol : comb_chain : composition : (X2)1(A2)4[(A2)120]((A2)5[(A2)120])33(A2)4(E2)1(A2)120 
+mol : comb_chain : theta : 437.5 
+newton : isaac : method : pseudohessian 
+newton : isaac : tolerance : 1e-07 
+newton : isaac : deltamax : 0.5 
+output : input.pro : type : profiles 
+output : input.pro : template : profile.tmp 
+output : input.kal : type : kal 
+output : input.kal : template : kal.tmp 
+sys : name : overflow_protection : true
+start

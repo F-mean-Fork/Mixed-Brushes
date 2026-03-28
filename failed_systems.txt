@@ -1,0 +1,218 @@
+P=20, m=5, n=0, sigma2=0.5 - TimeoutError: Frame: Calculation process is ruined
+P=20, m=5, n=0, sigma2=0.6 - TimeoutError: Frame: Calculation process is ruined
+P=20, m=5, n=0, sigma2=0.7 - TimeoutError: Frame: Calculation process is ruined
+P=20, m=5, n=0, sigma2=0.8 - TimeoutError: Frame: Calculation process is ruined
+P=20, m=5, n=0, sigma2=0.9 - TimeoutError: Frame: Calculation process is ruined
+P=20, m=4, n=2, sigma2=0.4 - TimeoutError: Frame: Calculation process is ruined
+P=16, m=4, n=2, sigma2=0.5 - TimeoutError: Frame: Calculation process is ruined
+P=24, m=4, n=2, sigma2=0.6 - TimeoutError: Frame: Calculation process is ruined
+P=16, m=4, n=2, sigma2=0.7 - AssertionError: 
+P=24, m=4, n=2, sigma2=0.8 - AssertionError: 
+P=20, m=4, n=2, sigma2=0.9 - AssertionError: 
+P=16, m=4, n=5, sigma2=0.01 - AssertionError: 
+P=24, m=4, n=5, sigma2=0.3 - TimeoutError: Frame: Calculation process is ruined
+P=20, m=4, n=5, sigma2=0.4 - TimeoutError: Frame: Calculation process is ruined
+P=16, m=4, n=5, sigma2=0.5 - AssertionError: 
+P=24, m=4, n=5, sigma2=0.6 - AssertionError: 
+P=16, m=4, n=5, sigma2=0.7 - AssertionError: 
+P=24, m=4, n=5, sigma2=0.8 - AssertionError: 
+P=20, m=4, n=5, sigma2=0.9 - AssertionError: 
+P=16, m=4, n=8, sigma2=0.01 - AssertionError: 
+P=20, m=4, n=8, sigma2=0.2 - TimeoutError: Frame: Calculation process is ruined
+P=24, m=4, n=8, sigma2=0.3 - TimeoutError: Frame: Calculation process is ruined
+P=20, m=4, n=8, sigma2=0.4 - AssertionError: 
+P=16, m=4, n=8, sigma2=0.5 - AssertionError: 
+P=24, m=4, n=8, sigma2=0.6 - AssertionError: 
+P=16, m=4, n=8, sigma2=0.7 - AssertionError: 
+P=24, m=4, n=8, sigma2=0.8 - AssertionError: 
+P=20, m=4, n=8, sigma2=0.9 - AssertionError: 
+P=12, m=3, n=9, sigma2=0.01 - AssertionError: 
+P=12, m=3, n=9, sigma2=0.2 - TimeoutError: Frame: Calculation process is ruined
+P=12, m=3, n=9, sigma2=0.3 - TimeoutError: Frame: Calculation process is ruined
+P=12, m=3, n=9, sigma2=0.4 - TimeoutError: Frame: Calculation process is ruined
+P=12, m=3, n=9, sigma2=0.5 - AssertionError: 
+P=12, m=3, n=9, sigma2=0.6 - AssertionError: 
+P=12, m=3, n=9, sigma2=0.7 - AssertionError: 
+P=12, m=3, n=9, sigma2=0.8 - AssertionError: 
+P=12, m=3, n=9, sigma2=0.9 - AssertionError: 
+P=16, m=4, n=12, sigma2=0.2 - TimeoutError: Frame: Calculation process is ruined
+P=16, m=4, n=12, sigma2=0.3 - TimeoutError: Frame: Calculation process is ruined
+P=16, m=4, n=12, sigma2=0.4 - TimeoutError: Frame: Calculation process is ruined
+P=16, m=4, n=12, sigma2=0.5 - AssertionError: 
+P=16, m=4, n=12, sigma2=0.6 - AssertionError: 
+P=16, m=4, n=12, sigma2=0.7 - AssertionError: 
+P=16, m=4, n=12, sigma2=0.8 - AssertionError: 
+P=16, m=4, n=12, sigma2=0.9 - AssertionError: 
+P=20, m=5, n=15, sigma2=0.2 - TimeoutError: Frame: Calculation process is ruined
+P=20, m=5, n=15, sigma2=0.3 - TimeoutError: Frame: Calculation process is ruined
+P=20, m=5, n=15, sigma2=0.4 - TimeoutError: Frame: Calculation process is ruined
+P=20, m=5, n=15, sigma2=0.5 - AssertionError: 
+P=20, m=5, n=15, sigma2=0.6 - AssertionError: 
+P=20, m=5, n=15, sigma2=0.7 - AssertionError: 
+P=20, m=5, n=15, sigma2=0.8 - AssertionError: 
+P=20, m=5, n=15, sigma2=0.9 - AssertionError: 
+P=20, m=4, n=16, sigma2=0.2 - TimeoutError: Frame: Calculation process is ruined
+P=24, m=4, n=16, sigma2=0.3 - TimeoutError: Frame: Calculation process is ruined
+P=20, m=4, n=16, sigma2=0.4 - AssertionError: 
+P=16, m=4, n=16, sigma2=0.5 - AssertionError: 
+P=24, m=4, n=16, sigma2=0.6 - AssertionError: 
+P=16, m=4, n=16, sigma2=0.7 - AssertionError: 
+P=24, m=4, n=16, sigma2=0.8 - AssertionError: 
+P=20, m=4, n=16, sigma2=0.9 - AssertionError: 
+P=24, m=4, n=21, sigma2=0.1 - TimeoutError: Frame: Calculation process is ruined
+P=20, m=4, n=21, sigma2=0.2 - TimeoutError: Frame: Calculation process is ruined
+P=24, m=4, n=21, sigma2=0.3 - TimeoutError: Frame: Calculation process is ruined
+P=20, m=4, n=21, sigma2=0.4 - AssertionError: 
+P=16, m=4, n=21, sigma2=0.5 - AssertionError: 
+P=24, m=4, n=21, sigma2=0.6 - AssertionError: 
+P=16, m=4, n=21, sigma2=0.7 - AssertionError: 
+P=24, m=4, n=21, sigma2=0.8 - AssertionError: 
+P=20, m=4, n=21, sigma2=0.9 - AssertionError: 
+P=24, m=4, n=26, sigma2=0.1 - TimeoutError: Frame: Calculation process is ruined
+P=20, m=4, n=26, sigma2=0.2 - TimeoutError: Frame: Calculation process is ruined
+P=24, m=4, n=26, sigma2=0.3 - AssertionError: 
+P=20, m=4, n=26, sigma2=0.4 - AssertionError: 
+P=16, m=4, n=26, sigma2=0.5 - AssertionError: 
+P=24, m=4, n=26, sigma2=0.6 - AssertionError: 
+P=16, m=4, n=26, sigma2=0.7 - AssertionError: 
+P=24, m=4, n=26, sigma2=0.8 - AssertionError: 
+P=20, m=4, n=26, sigma2=0.9 - AssertionError: 
+P=15, m=3, n=24, sigma2=0.1 - TimeoutError: Frame: Calculation process is ruined
+P=15, m=3, n=24, sigma2=0.2 - TimeoutError: Frame: Calculation process is ruined
+P=15, m=3, n=24, sigma2=0.3 - TimeoutError: Frame: Calculation process is ruined
+P=15, m=3, n=24, sigma2=0.4 - AssertionError: 
+P=15, m=3, n=24, sigma2=0.5 - AssertionError: 
+P=15, m=3, n=24, sigma2=0.6 - AssertionError: 
+P=15, m=3, n=24, sigma2=0.7 - AssertionError: 
+P=15, m=3, n=24, sigma2=0.8 - AssertionError: 
+P=15, m=3, n=24, sigma2=0.9 - AssertionError: 
+P=20, m=4, n=32, sigma2=0.1 - TimeoutError: Frame: Calculation process is ruined
+P=20, m=4, n=32, sigma2=0.2 - TimeoutError: Frame: Calculation process is ruined
+P=20, m=4, n=32, sigma2=0.3 - TimeoutError: Frame: Calculation process is ruined
+P=20, m=4, n=32, sigma2=0.4 - AssertionError: 
+P=20, m=4, n=32, sigma2=0.5 - AssertionError: 
+P=20, m=4, n=32, sigma2=0.6 - AssertionError: 
+P=20, m=4, n=32, sigma2=0.7 - AssertionError: 
+P=20, m=4, n=32, sigma2=0.8 - AssertionError: 
+P=20, m=4, n=32, sigma2=0.9 - AssertionError: 
+P=25, m=5, n=40, sigma2=0.1 - TimeoutError: Frame: Calculation process is ruined
+P=25, m=5, n=40, sigma2=0.2 - TimeoutError: Frame: Calculation process is ruined
+P=25, m=5, n=40, sigma2=0.3 - TimeoutError: Frame: Calculation process is ruined
+P=25, m=5, n=40, sigma2=0.4 - AssertionError: 
+P=25, m=5, n=40, sigma2=0.5 - AssertionError: 
+P=25, m=5, n=40, sigma2=0.6 - AssertionError: 
+P=25, m=5, n=40, sigma2=0.7 - AssertionError: 
+P=25, m=5, n=40, sigma2=0.8 - AssertionError: 
+P=25, m=5, n=40, sigma2=0.9 - AssertionError: 
+P=24, m=4, n=38, sigma2=0.1 - TimeoutError: Frame: Calculation process is ruined
+P=20, m=4, n=38, sigma2=0.2 - TimeoutError: Frame: Calculation process is ruined
+P=24, m=4, n=38, sigma2=0.3 - AssertionError: 
+P=20, m=4, n=38, sigma2=0.4 - AssertionError: 
+P=16, m=4, n=38, sigma2=0.5 - AssertionError: 
+P=24, m=4, n=38, sigma2=0.6 - AssertionError: 
+P=16, m=4, n=38, sigma2=0.7 - AssertionError: 
+P=24, m=4, n=38, sigma2=0.8 - AssertionError: 
+P=20, m=4, n=38, sigma2=0.9 - AssertionError: 
+P=24, m=4, n=45, sigma2=0.1 - TimeoutError: Frame: Calculation process is ruined
+P=20, m=4, n=45, sigma2=0.2 - TimeoutError: Frame: Calculation process is ruined
+P=24, m=4, n=45, sigma2=0.3 - AssertionError: 
+P=20, m=4, n=45, sigma2=0.4 - AssertionError: 
+P=16, m=4, n=45, sigma2=0.5 - AssertionError: 
+P=24, m=4, n=45, sigma2=0.6 - AssertionError: 
+P=16, m=4, n=45, sigma2=0.7 - AssertionError: 
+P=24, m=4, n=45, sigma2=0.8 - AssertionError: 
+P=20, m=4, n=45, sigma2=0.9 - AssertionError: 
+P=24, m=4, n=52, sigma2=0.1 - TimeoutError: Frame: Calculation process is ruined
+P=20, m=4, n=52, sigma2=0.2 - TimeoutError: Frame: Calculation process is ruined
+P=24, m=4, n=52, sigma2=0.3 - AssertionError: 
+P=20, m=4, n=52, sigma2=0.4 - AssertionError: 
+P=16, m=4, n=52, sigma2=0.5 - AssertionError: 
+P=24, m=4, n=52, sigma2=0.6 - AssertionError: 
+P=16, m=4, n=52, sigma2=0.7 - AssertionError: 
+P=24, m=4, n=52, sigma2=0.8 - AssertionError: 
+P=20, m=4, n=52, sigma2=0.9 - AssertionError: 
+P=18, m=3, n=45, sigma2=0.1 - TimeoutError: Frame: Calculation process is ruined
+P=18, m=3, n=45, sigma2=0.2 - TimeoutError: Frame: Calculation process is ruined
+P=18, m=3, n=45, sigma2=0.3 - AssertionError: 
+P=18, m=3, n=45, sigma2=0.4 - AssertionError: 
+P=18, m=3, n=45, sigma2=0.5 - AssertionError: 
+P=18, m=3, n=45, sigma2=0.6 - AssertionError: 
+P=18, m=3, n=45, sigma2=0.7 - AssertionError: 
+P=18, m=3, n=45, sigma2=0.8 - AssertionError: 
+P=18, m=3, n=45, sigma2=0.9 - AssertionError: 
+P=24, m=4, n=60, sigma2=0.1 - TimeoutError: Frame: Calculation process is ruined
+P=24, m=4, n=60, sigma2=0.2 - TimeoutError: Frame: Calculation process is ruined
+P=24, m=4, n=60, sigma2=0.3 - AssertionError: 
+P=24, m=4, n=60, sigma2=0.4 - AssertionError: 
+P=24, m=4, n=60, sigma2=0.5 - AssertionError: 
+P=24, m=4, n=60, sigma2=0.6 - AssertionError: 
+P=24, m=4, n=60, sigma2=0.7 - AssertionError: 
+P=24, m=4, n=60, sigma2=0.8 - AssertionError: 
+P=24, m=4, n=60, sigma2=0.9 - AssertionError: 
+P=30, m=5, n=75, sigma2=0.01 - AssertionError: 
+P=30, m=5, n=75, sigma2=0.1 - TimeoutError: Frame: Calculation process is ruined
+P=30, m=5, n=75, sigma2=0.2 - TimeoutError: Frame: Calculation process is ruined
+P=30, m=5, n=75, sigma2=0.3 - AssertionError: 
+P=30, m=5, n=75, sigma2=0.4 - AssertionError: 
+P=30, m=5, n=75, sigma2=0.5 - AssertionError: 
+P=30, m=5, n=75, sigma2=0.6 - AssertionError: 
+P=30, m=5, n=75, sigma2=0.7 - AssertionError: 
+P=30, m=5, n=75, sigma2=0.8 - AssertionError: 
+P=30, m=5, n=75, sigma2=0.9 - AssertionError: 
+P=24, m=4, n=68, sigma2=0.1 - TimeoutError: Frame: Calculation process is ruined
+P=20, m=4, n=68, sigma2=0.2 - TimeoutError: Frame: Calculation process is ruined
+P=24, m=4, n=68, sigma2=0.3 - AssertionError: 
+P=20, m=4, n=68, sigma2=0.4 - AssertionError: 
+P=16, m=4, n=68, sigma2=0.5 - AssertionError: 
+P=24, m=4, n=68, sigma2=0.6 - AssertionError: 
+P=16, m=4, n=68, sigma2=0.7 - AssertionError: 
+P=24, m=4, n=68, sigma2=0.8 - AssertionError: 
+P=20, m=4, n=68, sigma2=0.9 - AssertionError: 
+P=24, m=4, n=77, sigma2=0.1 - TimeoutError: Frame: Calculation process is ruined
+P=20, m=4, n=77, sigma2=0.2 - AssertionError: 
+P=24, m=4, n=77, sigma2=0.3 - AssertionError: 
+P=20, m=4, n=77, sigma2=0.4 - AssertionError: 
+P=16, m=4, n=77, sigma2=0.5 - AssertionError: 
+P=24, m=4, n=77, sigma2=0.6 - AssertionError: 
+P=16, m=4, n=77, sigma2=0.7 - AssertionError: 
+P=24, m=4, n=77, sigma2=0.8 - AssertionError: 
+P=20, m=4, n=77, sigma2=0.9 - AssertionError: 
+P=24, m=4, n=86, sigma2=0.1 - TimeoutError: Frame: Calculation process is ruined
+P=20, m=4, n=86, sigma2=0.2 - AssertionError: 
+P=24, m=4, n=86, sigma2=0.3 - AssertionError: 
+P=20, m=4, n=86, sigma2=0.4 - AssertionError: 
+P=16, m=4, n=86, sigma2=0.5 - AssertionError: 
+P=24, m=4, n=86, sigma2=0.6 - AssertionError: 
+P=16, m=4, n=86, sigma2=0.7 - AssertionError: 
+P=24, m=4, n=86, sigma2=0.8 - AssertionError: 
+P=20, m=4, n=86, sigma2=0.9 - AssertionError: 
+P=21, m=3, n=72, sigma2=0.01 - AssertionError: 
+P=21, m=3, n=72, sigma2=0.1 - TimeoutError: Frame: Calculation process is ruined
+P=21, m=3, n=72, sigma2=0.2 - AssertionError: 
+P=21, m=3, n=72, sigma2=0.3 - AssertionError: 
+P=21, m=3, n=72, sigma2=0.4 - AssertionError: 
+P=21, m=3, n=72, sigma2=0.5 - AssertionError: 
+P=21, m=3, n=72, sigma2=0.6 - AssertionError: 
+P=21, m=3, n=72, sigma2=0.7 - AssertionError: 
+P=21, m=3, n=72, sigma2=0.8 - AssertionError: 
+P=21, m=3, n=72, sigma2=0.9 - AssertionError: 
+P=28, m=4, n=96, sigma2=0.01 - AssertionError: 
+P=28, m=4, n=96, sigma2=0.1 - TimeoutError: Frame: Calculation process is ruined
+P=28, m=4, n=96, sigma2=0.2 - AssertionError: 
+P=28, m=4, n=96, sigma2=0.3 - AssertionError: 
+P=28, m=4, n=96, sigma2=0.4 - AssertionError: 
+P=28, m=4, n=96, sigma2=0.5 - AssertionError: 
+P=28, m=4, n=96, sigma2=0.6 - AssertionError: 
+P=28, m=4, n=96, sigma2=0.7 - AssertionError: 
+P=28, m=4, n=96, sigma2=0.8 - AssertionError: 
+P=28, m=4, n=96, sigma2=0.9 - AssertionError: 
+P=35, m=5, n=120, sigma2=0.01 - AssertionError: 
+P=35, m=5, n=120, sigma2=0.1 - TimeoutError: Frame: Calculation process is ruined
+P=35, m=5, n=120, sigma2=0.2 - AssertionError: 
+P=35, m=5, n=120, sigma2=0.3 - AssertionError: 
+P=35, m=5, n=120, sigma2=0.4 - AssertionError: 
+P=35, m=5, n=120, sigma2=0.5 - AssertionError: 
+P=35, m=5, n=120, sigma2=0.6 - AssertionError: 
+P=35, m=5, n=120, sigma2=0.7 - AssertionError: 
+P=35, m=5, n=120, sigma2=0.8 - AssertionError: 
+P=35, m=5, n=120, sigma2=0.9 - AssertionError: 

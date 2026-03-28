@@ -1,0 +1,7 @@
+C:\Users\User\Desktop\IMC\Mixed_brushes\interpenetration\sfbox_api\data\sfbox.exe version 2.0.0.2 date: 2014-7-15
+Checking inputfile C:\Users\User\Desktop\IMC\Mixed_brushes\interpenetration\sfbox_api\data\input.in for errors
+
+Fatal error reading inputfile 'C:\Users\User\Desktop\IMC\Mixed_brushes\interpenetration\sfbox_api\data\input.in' in line 31
+Illegal value for: mol : linear_chain : theta
+437.5 is too high, value should be less than 2.95e+002
+Aborting...

@@ -1,0 +1,2 @@
+sys : name : free energy	sys : name : free energy(po)	mol : Water : ln(G(N|1))	mol : linear_chain : ln(G(N|1))	mol : comb_chain : ln(G(N|1))
+-3.602333e+001	-3.602333e+001	5.526448e+000	-2.576556e+002	-1.329661e+003
